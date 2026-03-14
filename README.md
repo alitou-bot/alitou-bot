@@ -48,8 +48,8 @@ while working at **MpSOFT** on BPMN workflow automation and Java EE systems.
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ala-nsibi)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ala-nsibi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alitou-bot)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alitou-bot)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alansibi20@gmail.com)
 
 ---
@@ -58,11 +58,11 @@ while working at **MpSOFT** on BPMN workflow automation and Java EE systems.
 
 <div align="center">
 
-![Ala's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ala-nsibi&show_icons=true&theme=github_dark&hide_border=true)
+![Ala's GitHub Stats](https://github-readme-stats.vercel.app/api?username=alitou-bot&show_icons=true&theme=github_dark&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ala-nsibi&layout=compact&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alitou-bot&layout=compact&theme=github_dark&hide_border=true)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ala-nsibi&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=alitou-bot&theme=github-dark-blue&hide_border=true)](https://git.io/streak-stats)
 
 </div>
 
